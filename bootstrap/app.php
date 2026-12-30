@@ -21,5 +21,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
         $exceptions->report(function (\Throwable $e) {
             error_log('PENYEBAB: '.get_class($e).': '.substr($e->getMessage(), 0, 500));
+
+            return false;
         });
     })->create();
