@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'Beranda — '.($settings['site_name'] ?? 'Politeknik Nusantara'))
+@section('title', 'Beranda — '.($settings['site_name'] ?? 'Institut Nusantara'))
 
 @section('content')
     @php
@@ -33,7 +33,7 @@
                 </h1>
 
                 <p class="font-body text-body-md lg:text-body-lg text-light-primary-container text-pretty max-w-prose">
-                    {{ $settings['hero_subtitle'] ?? 'Politeknik Nusantara menyajikan informasi akademik terbaru, profil program studi, serta katalog jurnal ilmiah dan edisi terbit institusi dalam satu portal terpadu.' }}
+                    {{ $settings['hero_subtitle'] ?? 'Institut Nusantara menyajikan informasi akademik terbaru, profil program studi, serta katalog jurnal ilmiah dan edisi terbit institusi dalam satu portal terpadu.' }}
                 </p>
 
                 <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm sm:gap-gutter-md">
@@ -65,26 +65,26 @@
             <div class="lg:col-span-6">
                 <img
                     src="{{ $heroImageUrl }}"
-                    alt="Gedung utama kampus {{ $settings['site_name'] ?? 'Politeknik Nusantara' }} yang modern"
+                    alt="Gedung utama kampus {{ $settings['site_name'] ?? 'Institut Nusantara' }} yang modern"
                     class="w-full h-56 sm:h-80 lg:h-[420px] object-cover rounded-lg border border-light-outline"
                 >
             </div>
         </div>
     </section>
 
-    {{-- Sambutan Direktur --}}
+    {{-- Sambutan Rektor --}}
     <section class="bg-light-surface py-section-sm lg:py-section border-b border-light-outline-variant">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
             <div class="hidden lg:block lg:col-span-4">
                 <img
                     src="{{ $directorPhotoUrl }}"
-                    alt="{{ $settings['director_name'] ?? 'Direktur' }}"
+                    alt="{{ $settings['director_name'] ?? 'Rektor' }}"
                     class="w-full h-[380px] object-cover rounded-lg border border-light-outline-variant"
                 >
             </div>
 
             <div class="lg:col-span-8 flex flex-col gap-gutter-md">
-                <span class="font-label text-label-md lg:text-label-lg text-light-secondary">Sambutan Direktur</span>
+                <span class="font-label text-label-md lg:text-label-lg text-light-secondary">Sambutan Rektor</span>
                 <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary text-balance">
                     {{ $settings['director_greeting_title'] ?? 'Sinergi Pendidikan Vokasi dan Publikasi Ilmiah untuk Kemajuan Bangsa' }}
                 </h2>
@@ -92,12 +92,12 @@
                 <div class="flex lg:hidden items-center gap-gutter-md">
                     <img
                         src="{{ $directorPhotoUrl }}"
-                        alt="{{ $settings['director_name'] ?? 'Direktur' }}"
+                        alt="{{ $settings['director_name'] ?? 'Rektor' }}"
                         class="w-20 h-24 object-cover rounded border border-light-outline-variant shrink-0"
                     >
                     <div>
                         <p class="font-headline text-title-md text-light-primary">{{ $settings['director_name'] ?? 'Dr. Ir. Hendra Wijaya, M.T.' }}</p>
-                        <p class="font-body text-body-sm text-light-on-surface-variant">{{ $settings['director_title'] ?? 'Direktur Politeknik Nusantara' }}</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant">{{ $settings['director_title'] ?? 'Rektor Institut Nusantara' }}</p>
                     </div>
                 </div>
 
@@ -109,7 +109,7 @@
 
                 <div class="hidden lg:block pt-gutter-sm">
                     <p class="font-headline text-title-lg text-light-primary">{{ $settings['director_name'] ?? 'Dr. Ir. Hendra Wijaya, M.T.' }}</p>
-                    <p class="font-body text-body-sm text-light-on-surface-variant">{{ $settings['director_title'] ?? 'Direktur Politeknik Nusantara' }}</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">{{ $settings['director_title'] ?? 'Rektor Institut Nusantara' }}</p>
                 </div>
             </div>
         </div>
@@ -182,7 +182,7 @@
             <div class="lg:col-span-5 flex flex-col gap-gutter-md p-gutter-lg lg:p-gutter-xl rounded-lg bg-light-primary text-light-on-primary">
                 <span class="font-label text-label-md lg:text-label-lg text-accent-soft">Visi Institusi</span>
                 <h2 class="font-headline text-headline-sm lg:text-headline-md text-light-on-primary text-balance">
-                    {{ $settings['vision'] ?? 'Menjadi Politeknik Unggulan Berstandar Internasional yang Inovatif dalam Pendidikan Vokasi dan Riset Terapan pada Tahun 2035.' }}
+                    {{ $settings['vision'] ?? 'Menjadi Institut Unggulan Berstandar Internasional yang Inovatif dalam Pendidikan Vokasi dan Riset Terapan pada Tahun 2035.' }}
                 </h2>
             </div>
 
@@ -259,7 +259,7 @@
             <div class="lg:col-span-6">
                 <img
                     src="{{ $facilityImageUrl }}"
-                    alt="Laboratorium otomasi dan robotika modern di {{ $settings['site_name'] ?? 'Politeknik Nusantara' }}"
+                    alt="Laboratorium otomasi dan robotika modern di {{ $settings['site_name'] ?? 'Institut Nusantara' }}"
                     class="w-full h-56 sm:h-80 lg:h-[380px] object-cover rounded-lg border border-light-outline-variant"
                 >
             </div>

@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', $article->title.' — '.($settings['site_name'] ?? 'Politeknik Nusantara'))
+@section('title', $article->title.' — '.($settings['site_name'] ?? 'Institut Nusantara'))
 
 @section('content')
     @php

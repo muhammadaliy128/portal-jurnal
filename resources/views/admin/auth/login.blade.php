@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Admin — {{ $settings['site_name'] ?? 'Politeknik Nusantara' }}</title>
+    <title>Login Admin — {{ $settings['site_name'] ?? 'Institut Nusantara' }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@
                 </a>
                 <div>
                     <h1 class="font-headline text-headline-sm text-light-primary">Login Panel Admin</h1>
-                    <p class="font-body text-body-md text-light-on-surface-variant">{{ $settings['site_name'] ?? 'Politeknik Nusantara' }}</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant">{{ $settings['site_name'] ?? 'Institut Nusantara' }}</p>
                 </div>
             </div>
 

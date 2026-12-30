@@ -1,4 +1,4 @@
-# PRD Portal Politeknik Nusantara (nama fiktif)
+# PRD Portal Institut Nusantara (nama fiktif)
 
 ## 1. Latar belakang
 Calon mahasiswa, mahasiswa, dan masyarakat membutuhkan satu tempat untuk mendapat informasi kampus. Jurnal ilmiah institusi beserta edisi terbitnya juga perlu mudah ditemukan.

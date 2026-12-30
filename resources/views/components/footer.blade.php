@@ -1,11 +1,11 @@
 @props(['settings' => []])
 
 @php
-    $siteName = $settings['site_name'] ?? 'Politeknik Nusantara';
+    $siteName = $settings['site_name'] ?? 'Institut Nusantara';
     $address = $settings['address'] ?? 'Jl. Soekarno-Hatta No. 145, Kota Bandung, Jawa Barat 40235.';
-    $email = $settings['email'] ?? 'humas@poltek-nusantara.ac.id';
+    $email = $settings['email'] ?? 'humas@institut-nusantara.ac.id';
     $phone = $settings['phone'] ?? '(022) 731-4580';
-    $copyright = $settings['footer_copyright'] ?? '© 2026 Politeknik Nusantara. Hak Cipta Dilindungi.';
+    $copyright = $settings['footer_copyright'] ?? '© 2026 Institut Nusantara. Hak Cipta Dilindungi.';
     $tagline = $settings['footer_tagline'] ?? 'Portal Informasi Kampus & Jurnal Ilmiah';
 
     $socials = array_filter([

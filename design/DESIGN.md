@@ -1,11 +1,11 @@
 ---
-name: "Politeknik Nusantara"
-description: "Sistem desain portal resmi Politeknik Nusantara yang modern, bersih, dan profesional dengan dominasi biru tua, aksen oranye, dan latar putih."
+name: "Institut Nusantara"
+description: "Sistem desain portal resmi Institut Nusantara yang modern, bersih, dan profesional dengan dominasi biru tua, aksen oranye, dan latar putih."
 ---
 
 ## Overview
 
-Politeknik Nusantara adalah institusi pendidikan tinggi vokasi unggulan yang mengembangkan pembelajaran terapan dan publikasi jurnal ilmiah. Sistem desain ini mengusung gaya **Corporate / Modern** yang bersih, terstruktur, dan kredibel—dirancang untuk melayani calon mahasiswa, mahasiswa aktif, dosen, peneliti, serta masyarakat.
+Institut Nusantara adalah institusi pendidikan tinggi vokasi unggulan yang mengembangkan pembelajaran terapan dan publikasi jurnal ilmiah. Sistem desain ini mengusung gaya **Corporate / Modern** yang bersih, terstruktur, dan kredibel—dirancang untuk melayani calon mahasiswa, mahasiswa aktif, dosen, peneliti, serta masyarakat.
 
 Komposisi visual mengutamakan keterbacaan tinggi di atas latar putih yang lapang, dipadukan dengan biru tua sebagai warna otoritas akademik dan oranye sebagai aksen energi vokasi serta ajakan bertindak (CTA).
 

@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'Pengumuman — '.($settings['site_name'] ?? 'Politeknik Nusantara'))
+@section('title', 'Pengumuman — '.($settings['site_name'] ?? 'Institut Nusantara'))
 
 @section('content')
     <div class="bg-light-surface-container-low min-h-full">
@@ -9,7 +9,7 @@
                 <span class="font-label text-label-md lg:text-label-lg text-light-secondary">Informasi Resmi</span>
                 <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Pengumuman Kampus</h1>
                 <p class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant max-w-2xl">
-                    Edaran akademik, jadwal penerbitan jurnal ilmiah, dan informasi resmi dari {{ $settings['site_name'] ?? 'Politeknik Nusantara' }}.
+                    Edaran akademik, jadwal penerbitan jurnal ilmiah, dan informasi resmi dari {{ $settings['site_name'] ?? 'Institut Nusantara' }}.
                 </p>
             </div>
         </section>

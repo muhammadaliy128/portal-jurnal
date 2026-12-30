@@ -25,8 +25,8 @@ class PublicPagesTest extends TestCase
         $response = $this->get(route('home'));
 
         $response->assertOk()
-            ->assertSee('Politeknik Nusantara')
-            ->assertSee('Sambutan Direktur')
+            ->assertSee('Institut Nusantara')
+            ->assertSee('Sambutan Rektor')
             ->assertSee('Rekayasa Perangkat Lunak')
             ->assertSee('Lab Otomasi & Robotika')
             ->assertSee('Katalog Jurnal')

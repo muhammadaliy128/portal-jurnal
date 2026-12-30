@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Admin') — {{ $settings['site_name'] ?? 'Politeknik Nusantara' }}</title>
+    <title>@yield('title', 'Admin') — {{ $settings['site_name'] ?? 'Institut Nusantara' }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 @php
-    $siteName = $settings['site_name'] ?? 'Politeknik Nusantara';
+    $siteName = $settings['site_name'] ?? 'Institut Nusantara';
     $navItems = [
         ['label' => 'Dashboard', 'icon' => 'dashboard', 'route' => 'admin.dashboard', 'active' => request()->routeIs('admin.dashboard')],
         ['label' => 'Jurnal Ilmiah', 'icon' => 'menu_book', 'route' => 'admin.journals.index', 'active' => request()->routeIs('admin.journals.*')],

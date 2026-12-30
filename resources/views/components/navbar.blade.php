@@ -1,7 +1,7 @@
 @props(['settings' => []])
 
 @php
-    $siteName = $settings['site_name'] ?? 'Politeknik Nusantara';
+    $siteName = $settings['site_name'] ?? 'Institut Nusantara';
     $siteTagline = $settings['site_tagline'] ?? 'Pendidikan Vokasi Unggul';
 
     $navItems = [

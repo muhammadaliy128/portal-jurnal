@@ -27,11 +27,11 @@ class ProfileSettingController extends Controller
             'vision' => ['required', 'string', 'max:1000'],
             'mission' => ['required', 'string', 'max:4000'],
         ], [
-            'director_name.required' => 'Nama direktur wajib diisi.',
-            'director_title.required' => 'Jabatan direktur wajib diisi.',
+            'director_name.required' => 'Nama rektor wajib diisi.',
+            'director_title.required' => 'Jabatan rektor wajib diisi.',
             'director_greeting_title.required' => 'Judul sambutan wajib diisi.',
             'director_greeting_body.required' => 'Isi sambutan wajib diisi.',
-            'director_photo.image' => 'Foto direktur harus berupa gambar.',
+            'director_photo.image' => 'Foto rektor harus berupa gambar.',
             'director_photo.mimes' => 'Format foto harus JPG, PNG, atau WebP.',
             'director_photo.max' => 'Ukuran foto maksimal 1 MB.',
             'vision.required' => 'Visi kampus wajib diisi.',
@@ -66,6 +66,6 @@ class ProfileSettingController extends Controller
 
         return redirect()
             ->route('admin.profile.edit')
-            ->with('status', 'Sambutan direktur dan visi-misi berhasil diperbarui.');
+            ->with('status', 'Sambutan rektor dan visi-misi berhasil diperbarui.');
     }
 }

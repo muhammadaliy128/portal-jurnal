@@ -1,7 +1,7 @@
 # AGENTS.md
 
 ## Proyek
-Portal Politeknik Nusantara (fiktif). Acuan utama: docs/PRD.md.
+Portal Institut Nusantara (fiktif). Acuan utama: docs/PRD.md.
 
 ## Stack
 Laravel 13, Blade, Tailwind CSS, Alpine.js, MySQL (lokal), PostgreSQL Supabase dan Vercel (online).
